@@ -1,0 +1,41 @@
+# Python / Jupyter
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# macOS and Office lock files
+.DS_Store
+~$*
+
+# Raw data (2.8 GB) is not stored in git: download it from Kaggle into data/raw/
+data/raw/
+
+# Large intermediate files are recreated by the notebooks (run src/run_notebooks.py)
+data/processed/*
+!data/processed/daily_counts.csv
+!data/processed/full_file_year_severity_counts.csv
+!data/processed/full_file_year_source_counts.csv
+!data/processed/daily_forecasts.csv
+!data/processed/val_ranking_scores.csv
+
+# Local run logs and MLflow store (recreated by src/mlflow_tracking.py)
+logs/
+mlruns/
+mlflow.db
+
+# Local-only files (kept on the computer, not in the repository)
+Accident_Severity_Intelligence.docx
+CLAUDE.md
+PROGRESS.md
+defense_notes_ru/
+reports/dm_*
+
+# Report, slides and their generators stay local
+reports/*.docx
+reports/*.pptx
+reports/Team_Contribution_Statement.md
+src/make_report.py
+src/make_presentation.py
+src/docx_helpers.py
+src/pptx_helpers.py

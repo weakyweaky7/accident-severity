@@ -1,0 +1,28 @@
+# Python 3.9 (tested with 3.9.6 on macOS, Apple M2, 8 GB RAM)
+numpy==2.0.2
+pandas==2.3.3
+scipy==1.13.1
+scikit-learn==1.6.1
+imbalanced-learn==0.12.4
+lightgbm==4.6.0
+statsmodels==0.14.6
+matplotlib==3.9.4
+seaborn==0.13.2
+joblib==1.5.3
+threadpoolctl==3.7.0
+
+# notebooks
+jupyter==1.1.1
+notebook==7.5.8
+ipykernel==6.31.0
+nbconvert==7.17.2
+
+# report and presentation generation
+python-docx==1.2.0
+python-pptx==1.0.2
+
+# macOS note: LightGBM needs the OpenMP runtime -> `brew install libomp`
+
+# optional: web app and experiment tracking
+streamlit==1.50.0
+mlflow==3.1.4

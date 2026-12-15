@@ -1,0 +1,5 @@
+feature_set,accuracy,macro_f1,pr_auc_high_3_4,roc_auc_ovr_macro
+main features (no leakage),0.633,0.31,0.257,0.6986
++ Distance(mi),0.6029,0.341,0.2526,0.7908
++ Source,0.6513,0.3774,0.4165,0.7374
++ duration (End_Time),0.7025,0.3395,0.3592,0.753

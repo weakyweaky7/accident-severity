@@ -1,0 +1,66 @@
+column,role
+Start_Lat,raw numeric
+Start_Lng,raw numeric
+Temperature(F),raw numeric
+Humidity(%),raw numeric
+Pressure(in),raw numeric
+Visibility(mi),raw numeric
+Wind_Speed(mph),raw numeric
+Precipitation(in),raw numeric
+Amenity,raw flag
+Bump,raw flag
+Crossing,raw flag
+Give_Way,raw flag
+Junction,raw flag
+No_Exit,raw flag
+Railway,raw flag
+Roundabout,raw flag
+Station,raw flag
+Stop,raw flag
+Traffic_Calming,raw flag
+Traffic_Signal,raw flag
+Weather_Condition,raw categorical
+Wind_Direction,raw categorical
+Timezone,raw categorical
+Sunrise_Sunset,raw categorical
+Civil_Twilight,raw categorical
+State,raw categorical (target encoded)
+hour,new numeric
+day_of_week,new numeric
+month,new numeric
+hour_sin,new numeric
+hour_cos,new numeric
+infra_count,new numeric
+wind_speed_log,new numeric
+precipitation_log,new numeric
+is_weekend,new flag
+is_rush_hour,new flag
+is_night,new flag
+is_holiday,new flag
+is_interstate,new flag
+is_highway,new flag
+is_rain,new flag
+is_snow,new flag
+is_fog,new flag
+is_thunder,new flag
+is_low_visibility,new flag
+weather_group,new categorical
+street_type,new categorical
+End_Time,excluded: post-event / suspicious
+End_Lat,excluded: post-event / suspicious
+End_Lng,excluded: post-event / suspicious
+Distance(mi),excluded: post-event / suspicious
+Description,excluded: post-event / suspicious
+Source,excluded: post-event / suspicious
+ID,excluded: other reason
+Country,excluded: other reason
+Turning_Loop,excluded: other reason
+Wind_Chill(F),excluded: other reason
+Weather_Timestamp,excluded: other reason
+Airport_Code,excluded: other reason
+Zipcode,excluded: other reason
+City,excluded: other reason
+County,excluded: other reason
+Street,excluded: other reason
+Nautical_Twilight,excluded: other reason
+Astronomical_Twilight,excluded: other reason

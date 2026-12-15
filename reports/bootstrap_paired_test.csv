@@ -1,0 +1,5 @@
+metric,comparison,mean_difference,ci_low,ci_high,share_of_resamples_where_LightGBM_is_not_better
+macro_f1,LightGBM - Logistic Regression (C=10.0),0.11511616458191055,0.11201816454017897,0.11793383413937718,0.0
+macro_f1,LightGBM - Random Forest (depth=18),0.02808214760550932,0.02542929571410485,0.03047937973027668,0.0
+recall@10%,LightGBM - Logistic Regression (C=10.0),0.08875416383779879,0.07687337996325909,0.09967398170988508,0.0
+recall@10%,LightGBM - Random Forest (depth=18),0.03932686776170016,0.02985255734620108,0.049087764343062355,0.0
